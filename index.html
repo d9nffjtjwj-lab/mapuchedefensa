@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Defensa de las Memorias Indígenas | Memorial interactivo mapuche</title>
+    <meta
+      name="description"
+      content="Experiencia documental y memorial interactiva sobre el pueblo mapuche en Chile."
+    />
+    <link rel="preconnect" href="https://commons.wikimedia.org" />
+    <link rel="preconnect" href="https://upload.wikimedia.org" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#entrada">Saltar al contenido</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#inicio" aria-label="Defensa de las Memorias Indígenas">
+        <img class="brand-logo" src="assets/dmi-logo.png" alt="" aria-hidden="true" />
+        <span>
+          <strong>Defensa de las Memorias Indígenas</strong>
+          <small>Memorial digital · BFI 2026</small>
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="#entrada">Inicio</a>
+        <a href="#cultura">Cultura</a>
+        <a href="#cronologia">Cronología</a>
+        <a href="#territorio">Territorio</a>
+        <a href="#actores">Actores</a>
+        <a href="#memorial">Memorial</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero cinematic" id="inicio" aria-labelledby="hero-title">
+        <canvas id="heroCanvas" aria-hidden="true"></canvas>
+        <div class="hero-atmosphere" aria-hidden="true"></div>
+        <div class="hero-light" aria-hidden="true"></div>
+        <div class="hero-content reveal">
+          <img class="hero-logo" src="assets/dmi-logo.png" alt="Logo de Defensa de las Memorias Indígenas" />
+          <p class="eyebrow">Archivo educativo · Memorial · Documental interactivo</p>
+          <h1 id="hero-title">Defensa de las Memorias Indígenas</h1>
+          <p class="hero-lead">
+            Una experiencia digital sobre el pueblo mapuche en Chile: territorio,
+            cultura, historia, violencia estructural, resistencia y memoria.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#entrada">Entrar al recorrido</a>
+            <a class="secondary-action" href="#actores">Ver mapa de actores</a>
+          </div>
+        </div>
+        <div class="scroll-cue" aria-hidden="true"><span></span></div>
+        <div class="hero-index reveal" aria-label="Ejes narrativos">
+          <span>Wallmapu</span>
+          <span>Diversidad de vida</span>
+          <span>Ley forestal 1974</span>
+          <span>Memoria</span>
+        </div>
+      </section>
+
+      <section class="opening-panel" id="entrada" aria-labelledby="entrada-title">
+        <div class="section-inner opening-grid">
+          <div class="reveal">
+            <p class="section-kicker"><span></span>Entrada al memorial</p>
+            <h2 id="entrada-title">No se trata solo de tierra. Se trata de continuidad.</h2>
+          </div>
+          <div class="opening-copy reveal">
+            <p>
+              El conflicto mapuche en Chile no puede comprenderse únicamente como un
+              problema de orden público. Involucra ocupación militar, reducción territorial,
+              políticas forestales, monocultivos, criminalización y una memoria histórica
+              transmitida por familias, comunidades, ceremonias y paisajes.
+            </p>
+            <p>
+              Este sitio funciona como una presentación BFI: sitúa el Wallmapu, explica
+              cultura y territorio, reconstruye una cronología larga y analiza un sistema
+              de actores con intereses, presiones y responsabilidades distintas.
+            </p>
+          </div>
+        </div>
+        <div class="opening-gallery reveal" aria-label="Archivo visual introductorio">
+          <button
+            class="image-tile image-tile-large"
+            type="button"
+            data-image="https://commons.wikimedia.org/wiki/Special:FilePath/Causa%20mapuche.jpg?width=1800"
+            data-title="Bandera mapuche en una movilización"
+            data-body="La Wenufoye aparece en manifestaciones como símbolo de identidad, memoria y presencia pública."
+          >
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Causa%20mapuche.jpg?width=900" alt="Bandera mapuche durante una movilización pública" />
+            <span>Identidad visible</span>
+          </button>
+          <button
+            class="image-tile"
+            type="button"
+            data-image="https://commons.wikimedia.org/wiki/Special:FilePath/Mapuche%20Machis.jpg?width=1500"
+            data-title="Machi y memoria espiritual"
+            data-body="La figura de la machi permite comprender que salud, territorio, ceremonia y biodiversidad forman parte de una misma relación cultural."
+          >
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mapuche%20Machis.jpg?width=700" alt="Machis mapuche en una imagen histórica" />
+            <span>Espiritualidad</span>
+          </button>
+          <button
+            class="image-tile"
+            type="button"
+            data-image="https://commons.wikimedia.org/wiki/Special:FilePath/Protestas%20Santiago%20Camilo%20Catrillanca%202018-11-15.jpg?width=1800"
+            data-title="Protestas por Camilo Catrillanca"
+            data-body="La memoria contemporánea del conflicto también se expresa en protestas urbanas, duelo público y exigencias de justicia."
+          >
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Protestas%20Santiago%20Camilo%20Catrillanca%202018-11-15.jpg?width=800" alt="Protesta en Santiago por Camilo Catrillanca" />
+            <span>Justicia y memoria</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="section editorial-index" aria-labelledby="editorial-title">
+        <div class="section-inner editorial-layout">
+          <div class="editorial-copy reveal">
+            <p class="section-kicker"><span></span>Recorrido documental</p>
+            <h2 id="editorial-title">Una experiencia en capas, pensada como archivo vivo.</h2>
+            <p>
+              Cada bloque funciona como una puerta de entrada: cultura, cronología,
+              territorio, actores y memoria. La navegación privilegia imágenes,
+              ritmo visual y claridad oral para sostener una presentación académica.
+            </p>
+            <div class="editorial-metrics" aria-label="Ejes del proyecto">
+              <span><strong>01</strong>Cultura</span>
+              <span><strong>02</strong>Historia</span>
+              <span><strong>03</strong>Conflicto</span>
+              <span><strong>04</strong>Memoria</span>
+            </div>
+          </div>
+          <div class="showcase-grid reveal" aria-label="Navegación visual del recorrido">
+            <a class="showcase-card" href="#cultura" style="--preview: var(--img-machi)">
+              <span>Cultura</span>
+              <strong>Lengua, machi, lof y territorio espiritual</strong>
+            </a>
+            <a class="showcase-card" href="#cronologia" style="--preview: var(--img-flag)">
+              <span>Cronología</span>
+              <strong>De la autonomía histórica a la criminalización</strong>
+            </a>
+            <a class="showcase-card" href="#territorio" style="--preview: var(--img-eucalyptus)">
+              <span>Territorio</span>
+              <strong>Plantaciones, agua, suelo y biodiversidad</strong>
+            </a>
+            <a class="showcase-card" href="#actores" style="--preview: var(--img-protest)">
+              <span>Actores</span>
+              <strong>Sistema de presiones, intereses y responsabilidades</strong>
+            </a>
+          </div>
+        </div>
+        <div class="memory-marquee" aria-hidden="true">
+          <span>MEMORIA · WALLMAPU · DIGNIDAD · TERRITORIO · RESISTENCIA ·</span>
+          <span>MEMORIA · WALLMAPU · DIGNIDAD · TERRITORIO · RESISTENCIA ·</span>
+        </div>
+      </section>
+
+      <section class="visual-chapter chapter-protest" aria-label="Pausa visual: movilización mapuche">
+        <div class="chapter-overlay">
+          <p class="eyebrow">Resistencia · dignidad · memoria pública</p>
+          <blockquote>
+            “Cuando una tierra recuerda sus nombres, también recuerda las heridas que
+            quisieron borrarla.”
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="section culture-section" id="cultura" aria-labelledby="culture-title">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="section-kicker"><span></span>Cultura, espiritualidad y territorio</p>
+            <h2 id="culture-title">El bosque, el agua y la lengua no son decorado: son archivo vivo.</h2>
+            <p>
+              La cultura mapuche vincula organización comunitaria, lengua, espiritualidad,
+              biodiversidad y territorio. Por eso la expansión forestal no es solo un impacto
+              económico: puede alterar las condiciones materiales de una cultura viva.
+            </p>
+          </div>
+          <div class="culture-lab">
+            <button
+              class="visual-card culture-image image-tile reveal"
+              type="button"
+              data-image="https://commons.wikimedia.org/wiki/Special:FilePath/Mapuche%20Machis.jpg?width=1600"
+              data-title="Machi, ceremonia y territorio"
+              data-body="Esta imagen histórica recuerda que la cultura mapuche no puede separarse de sus autoridades espirituales, sus ceremonias y sus espacios de vida."
+            >
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mapuche%20Machis.jpg?width=900" alt="Machis mapuche en una fotografía histórica" />
+              <span class="photo-caption">Archivo visual · cultura y espiritualidad</span>
+            </button>
+            <div class="culture-stack reveal" id="cultureStack" aria-label="Elementos culturales interactivos"></div>
+            <article class="info-panel reveal" id="culturePanel" aria-live="polite"></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section timeline-section" id="cronologia" aria-labelledby="timeline-title">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="section-kicker"><span></span>Historia y cronología interactiva</p>
+            <h2 id="timeline-title">Una línea larga: de la autonomía precolonial al conflicto contemporáneo.</h2>
+            <p>
+              Cada hito abre un panel modal con contexto, actores y consecuencias. La
+              cronología muestra cómo el conflicto actual se formó por capas históricas.
+            </p>
+          </div>
+          <div class="timeline-cinema reveal" id="timelineCinema" aria-label="Cronología interactiva"></div>
+        </div>
+      </section>
+
+      <section class="visual-chapter chapter-forest" aria-label="Pausa visual: bosque y monocultivo">
+        <div class="chapter-overlay right">
+          <p class="eyebrow">Territorio · agua · biodiversidad</p>
+          <blockquote>
+            “Un monocultivo puede parecer bosque desde lejos; desde la memoria, es una
+            ausencia organizada.”
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="section territory-section" id="territorio" aria-labelledby="territory-title">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="section-kicker"><span></span>Territorio y conflicto forestal</p>
+            <h2 id="territory-title">Wallmapu, plantaciones y despojo ambiental.</h2>
+            <p>
+              El Decreto Ley 701 de 1974 impulsó plantaciones de pino y eucalipto mediante
+              subsidios. El resumen ejecutivo vincula este modelo con concentración de
+              tierras, agotamiento hídrico, pérdida de biodiversidad, erosión y presión sobre
+              prácticas culturales.
+            </p>
+          </div>
+          <div class="territory-layout">
+            <div class="territory-map reveal" aria-label="Mapa interactivo del Chile centro-sur y territorio mapuche">
+              <svg class="chile-map-svg" viewBox="0 0 720 1040" role="img" aria-labelledby="map-title map-desc">
+                <title id="map-title">Chile centro-sur, Wallmapu y expansión forestal</title>
+                <desc id="map-desc">
+                  Mapa esquemático científico de Chile con foco en Biobío, La Araucanía,
+                  Los Ríos y Los Lagos, regiones asociadas a la presencia mapuche y a la
+                  expansión de plantaciones forestales.
+                </desc>
+                <defs>
+                  <linearGradient id="chileLand" x1="0" x2="1" y1="0" y2="1">
+                    <stop offset="0" stop-color="#174c74" />
+                    <stop offset="0.55" stop-color="#0e6b78" />
+                    <stop offset="1" stop-color="#10152a" />
+                  </linearGradient>
+                  <linearGradient id="wallmapuGlow" x1="0" x2="1" y1="0" y2="1">
+                    <stop offset="0" stop-color="#d0574c" stop-opacity="0.8" />
+                    <stop offset="0.52" stop-color="#2d8bb2" stop-opacity="0.82" />
+                    <stop offset="1" stop-color="#c7923c" stop-opacity="0.74" />
+                  </linearGradient>
+                  <clipPath id="chileClip">
+                    <path d="M383 58 C408 120 399 182 418 252 C438 326 423 397 450 472 C476 548 463 612 488 690 C517 782 485 866 515 979 L458 1012 C426 912 431 822 401 734 C376 660 389 590 363 511 C339 438 352 360 329 287 C307 216 332 136 319 71 Z" />
+                  </clipPath>
+                </defs>
+                <rect class="ocean-field" x="0" y="0" width="720" height="1040" />
+                <g class="map-grid">
+                  <path d="M70 150 H660 M70 310 H660 M70 470 H660 M70 630 H660 M70 790 H660 M70 950 H660" />
+                  <text x="82" y="145">30°S</text>
+                  <text x="82" y="305">34°S</text>
+                  <text x="82" y="465">38°S</text>
+                  <text x="82" y="625">42°S</text>
+                  <text x="82" y="785">46°S</text>
+                </g>
+                <path class="andes-ridge" d="M515 36 C570 176 553 306 601 438 C646 560 610 684 654 844 C672 907 681 965 688 1030" />
+                <path class="chile-outline" d="M383 58 C408 120 399 182 418 252 C438 326 423 397 450 472 C476 548 463 612 488 690 C517 782 485 866 515 979 L458 1012 C426 912 431 822 401 734 C376 660 389 590 363 511 C339 438 352 360 329 287 C307 216 332 136 319 71 Z" />
+                <g clip-path="url(#chileClip)">
+                  <rect class="zone-subtle" x="300" y="0" width="250" height="1040" />
+                  <rect class="map-zone bio" x="295" y="430" width="235" height="82" />
+                  <rect class="map-zone ara" x="305" y="512" width="235" height="118" />
+                  <rect class="map-zone rios" x="320" y="630" width="220" height="188" />
+                  <path class="wallmapu-zone" d="M304 410 H548 V824 H330 C318 748 324 676 306 612 C288 548 301 478 304 410 Z" />
+                  <g class="forest-dots">
+                    <circle cx="420" cy="468" r="7" />
+                    <circle cx="440" cy="494" r="5" />
+                    <circle cx="398" cy="532" r="6" />
+                    <circle cx="448" cy="562" r="8" />
+                    <circle cx="414" cy="604" r="6" />
+                    <circle cx="456" cy="646" r="7" />
+                    <circle cx="430" cy="684" r="5" />
+                  </g>
+                </g>
+                <path class="biobio-river" d="M286 431 C332 444 380 439 424 455" />
+                <g class="map-labels">
+                  <text x="112" y="92">Océano Pacífico</text>
+                  <text x="548" y="96">Cordillera de los Andes</text>
+                  <text x="284" y="396">Chile centro-sur</text>
+                  <text x="506" y="481">Biobío</text>
+                  <text x="515" y="572">La Araucanía</text>
+                  <text x="516" y="716">Los Ríos / Los Lagos</text>
+                  <text x="180" y="452">Río Biobío</text>
+                </g>
+                <g class="map-scale">
+                  <path d="M92 956 H172 M92 956 V948 M172 956 V948" />
+                  <text x="92" y="982">escala esquemática · Chile 30°S-44°S</text>
+                </g>
+              </svg>
+              <button class="map-hotspot is-active" type="button" data-zone="wallmapu" style="--x: 54%; --y: 53%">
+                Wallmapu / Gulumapu
+              </button>
+              <button class="map-hotspot" type="button" data-zone="biobio" style="--x: 66%; --y: 45%">
+                Biobío
+              </button>
+              <button class="map-hotspot" type="button" data-zone="araucania" style="--x: 64%; --y: 55%">
+                La Araucanía
+              </button>
+              <button class="map-hotspot" type="button" data-zone="rios" style="--x: 62%; --y: 69%">
+                Los Ríos / Los Lagos
+              </button>
+              <button class="map-hotspot forest-hotspot" type="button" data-zone="forestal" style="--x: 38%; --y: 61%">
+                Monocultivos forestales
+              </button>
+              <div class="map-legend" aria-hidden="true">
+                <span><i class="legend-wallmapu"></i> Wallmapu histórico</span>
+                <span><i class="legend-region"></i> regiones actuales</span>
+                <span><i class="legend-forest"></i> presión forestal</span>
+              </div>
+            </div>
+            <article class="info-panel territory-panel reveal" id="territoryPanel" aria-live="polite"></article>
+          </div>
+          <div class="impact-strip reveal">
+            <article><strong>Agua</strong><span>napas, vertientes y sequía</span></article>
+            <article><strong>Biodiversidad</strong><span>bosque nativo reemplazado</span></article>
+            <article><strong>Cultura</strong><span>lawen, piñones, fibras, ruka</span></article>
+            <article><strong>Derechos</strong><span>restitución y criminalización</span></article>
+          </div>
+          <div class="territory-photo-grid reveal" aria-label="Imágenes del territorio y del conflicto ambiental">
+            <button
+              class="image-tile"
+              type="button"
+              data-image="https://commons.wikimedia.org/wiki/Special:FilePath/Araucarias%20en%20Sierra%20Nevada.jpg?width=1800"
+              data-title="Bosque de araucarias cerca de Lonquimay"
+              data-body="El pehuén o araucaria tiene una importancia ecológica y cultural profunda en territorios del sur andino."
+            >
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Araucarias%20en%20Sierra%20Nevada.jpg?width=800" alt="Bosque de araucarias en Sierra Nevada, cerca de Lonquimay" />
+              <span>Bosque nativo</span>
+            </button>
+            <button
+              class="image-tile"
+              type="button"
+              data-image="https://commons.wikimedia.org/wiki/Special:FilePath/Quinchao%20%E2%80%93%20plantaci%C3%B3n%20de%20eucaliptos%20cerca%20la%20carretera%20W-589%2C%202019.jpg?width=1800"
+              data-title="Plantación de eucaliptos"
+              data-body="Las plantaciones homogéneas permiten discutir monocultivo, agua, suelo, biodiversidad y rentabilidad forestal."
+            >
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Quinchao%20%E2%80%93%20plantaci%C3%B3n%20de%20eucaliptos%20cerca%20la%20carretera%20W-589%2C%202019.jpg?width=800" alt="Plantación de eucaliptos en Chile" />
+              <span>Monocultivo</span>
+            </button>
+            <button
+              class="image-tile image-tile-wide"
+              type="button"
+              data-image="https://commons.wikimedia.org/wiki/Special:FilePath/Somos%20mapuche.jpg?width=1600"
+              data-title="Memoria pública y reivindicación"
+              data-body="La imagen pública de los nombres, rostros y consignas forma parte de la disputa por la memoria del conflicto."
+            >
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Somos%20mapuche.jpg?width=900" alt="Cartel de memoria en una protesta mapuche" />
+              <span>Reivindicación y duelo</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section actors-section" id="actores" aria-labelledby="actors-title">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="section-kicker"><span></span>Mapa interactivo de actores del conflicto</p>
+            <h2 id="actors-title">Un sistema de presiones: economía, Estado, memoria y territorio.</h2>
+            <p>
+              El antiguo diagrama se transforma aquí en una visualización interactiva:
+              nodos conectados por relaciones de conflicto, apoyo económico, represión,
+              impacto ambiental, resistencia y presión internacional.
+            </p>
+          </div>
+          <div class="system-layout">
+            <div class="system-map reveal" id="actorMap" aria-label="Mapa interactivo de actores">
+              <svg class="connection-layer" viewBox="0 0 1000 680" aria-hidden="true">
+                <defs>
+                  <marker id="arrowConflict" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                    <path d="M0,0 L0,6 L9,3 z" fill="#d0574c"></path>
+                  </marker>
+                  <marker id="arrowSupport" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                    <path d="M0,0 L0,6 L9,3 z" fill="#d79a4a"></path>
+                  </marker>
+                  <marker id="arrowImpact" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                    <path d="M0,0 L0,6 L9,3 z" fill="#2d8bb2"></path>
+                  </marker>
+                  <marker id="arrowExternal" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                    <path d="M0,0 L0,6 L9,3 z" fill="#49bfe3"></path>
+                  </marker>
+                </defs>
+                <g id="connectionLines"></g>
+              </svg>
+              <div class="actor-nodes" id="actorNodes"></div>
+            </div>
+            <aside class="actor-panel reveal" id="actorPanel" aria-live="polite"></aside>
+          </div>
+          <div class="relationship-legend reveal" aria-label="Leyenda de relaciones">
+            <span class="rel conflict">conflicto / presión / violencia</span>
+            <span class="rel support">apoyo económico y político</span>
+            <span class="rel impact">consecuencias culturales y ambientales</span>
+            <span class="rel external">denuncia / presión externa</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section evidence-section" aria-labelledby="evidence-title">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="section-kicker"><span></span>Base documental</p>
+            <h2 id="evidence-title">Datos para sostener una exposición oral rigurosa.</h2>
+            <p>
+              Estas referencias no sustituyen el análisis, pero ayudan a justificar
+              las cifras, los marcos legales y la lectura de derechos humanos.
+            </p>
+          </div>
+          <div class="evidence-grid reveal">
+            <article>
+              <span>Censo 2017</span>
+              <strong>1.745.147 personas se reconocieron mapuche en Chile.</strong>
+              <p>El INE identifica al pueblo mapuche como el grupo indígena más numeroso del país.</p>
+              <a href="https://www.ine.gob.cl/herramientas/portal-de-mapas/geodatos-abiertos/2020/10/12/d%C3%ADa-del-encuentro-entre-dos-mundos-los-pueblos-originarios-en-chile-seg%C3%BAn-el-censo-2017" target="_blank" rel="noreferrer">Ver fuente INE</a>
+            </article>
+            <article>
+              <span>Decreto Ley 701</span>
+              <strong>La política forestal de 1974 impulsó plantaciones mediante incentivos.</strong>
+              <p>CONAF lo presenta como cuerpo legal creado para desarrollar la actividad forestal chilena.</p>
+              <a href="https://www.conaf.cl/manejo-de-ecosistemas/gestion-forestal-suelos-y-agua/plantaciones-forestales/dl-701-y-sus-reglamentos/" target="_blank" rel="noreferrer">Ver fuente CONAF</a>
+            </article>
+            <article>
+              <span>Corte IDH</span>
+              <strong>El caso Norín Catrimán cuestionó la aplicación de la Ley Antiterrorista.</strong>
+              <p>La condena internacional permite analizar criminalización, debido proceso y protesta social.</p>
+              <a href="https://www.corteidh.or.cr/ver_ficha_tecnica.cfm?nId_Ficha=403" target="_blank" rel="noreferrer">Ver ficha Corte IDH</a>
+            </article>
+            <article>
+              <span>Forestales</span>
+              <strong>El conflicto no es solo cultural: también es económico y territorial.</strong>
+              <p>Reportajes e informes documentan vínculos entre comunidades, empresas forestales y restitución.</p>
+              <a href="https://www.ciperchile.cl/2021/08/06/el-26-de-las-comunidades-mapuche-mantiene-relaciones-de-colaboracion-o-prestacion-de-servicios-con-empresas-forestales/" target="_blank" rel="noreferrer">Ver investigación CIPER</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section memorial-section" id="memorial" aria-labelledby="memorial-title">
+        <div class="section-inner memorial-grid">
+          <div class="memorial-title reveal">
+            <p class="section-kicker"><span></span>Memoria / Memorial</p>
+            <h2 id="memorial-title">Nombrar también es cuidar.</h2>
+            <p>
+              El sitio termina con una pausa. No para cerrar el conflicto, sino para
+              recordar que los mapas, leyes y cifras remiten a vidas, familias y memorias.
+            </p>
+          </div>
+          <div class="testimony-card reveal">
+            <article id="testimonyText" aria-live="polite"></article>
+            <div class="testimony-controls">
+              <button type="button" data-testimony="prev" aria-label="Testimonio anterior">‹</button>
+              <button type="button" data-testimony="next" aria-label="Testimonio siguiente">›</button>
+            </div>
+          </div>
+        </div>
+        <div class="section-inner memorial-names reveal" aria-label="Nombres recordados">
+          <article><i></i><h3>Alex Lemun Saavedra</h3><p>1985-2002</p></article>
+          <article><i></i><h3>Matías Catrileo Quezada</h3><p>1984-2008</p></article>
+          <article><i></i><h3>Jaime Mendoza Collio</h3><p>1985-2009</p></article>
+          <article><i></i><h3>Camilo Catrillanca Marín</h3><p>1994-2018</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <img src="assets/dmi-logo.png" alt="Logo DMI" />
+      <div>
+        <p>Proyecto realizado por Pierre Loïc, alumno de TG4, Lycée Camille Claudel, 2026.</p>
+        <p>Defensa de las Memorias Indígenas · Sitio educativo ficticio · BFI final project</p>
+        <p class="image-credits">
+          Imágenes: Wikimedia Commons, con licencias indicadas en sus páginas originales
+          (Biblioteca del Congreso Nacional de Chile, Gustavo Milet, Warko, SrArancibbia,
+          Rec79, Draceane, troita_&lt;&gt;).
+        </p>
+      </div>
+    </footer>
+
+    <div class="modal" id="timelineModal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+      <div class="modal-backdrop" data-close-modal></div>
+      <article class="modal-panel">
+        <button class="modal-close" type="button" data-close-modal aria-label="Cerrar">×</button>
+        <div class="modal-visual" id="modalVisual" aria-hidden="true"></div>
+        <div class="modal-copy" id="modalCopy"></div>
+      </article>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
